@@ -6,7 +6,7 @@
 
 My primary research interests are in labour and public economics, and I'm interested in issues in household finance.
 
-### 🌐 &nbsp;[**rheachoudhary.github.io**](https://rheachoudhary.github.io)
+## 👉 &nbsp;[**Visit my website → rheachoudhary.github.io**](https://rheachoudhary.github.io)
 
 My academic website — research, working papers, and CV.
 
